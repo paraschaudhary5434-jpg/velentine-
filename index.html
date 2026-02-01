@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine 💘</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial;
+      background: pink;
+      overflow: hidden;
+    }
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      margin: 10px;
+    }
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Will you be my Valentine? 💖</h1>
+
+  <button onclick="yes()">YES ❤️</button>
+  <button id="no" ontouchstart="move()" onmouseover="move()">NO 💔</button>
+
+  <script>
+    function move() {
+      const x = Math.random() * (window.innerWidth - 120);
+      const y = Math.random() * (window.innerHeight - 120);
+      const noBtn = document.getElementById("no");
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    }
+
+    function yes() {
+      document.body.innerHTML = "<h1>Yay! 💕 I knew it 😍</h1>";
+    }
+  </script>
+
+</body>
+</html>
